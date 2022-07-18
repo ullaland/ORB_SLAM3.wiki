@@ -14,14 +14,14 @@ header:
 height: 480
 width: 848
 distortion_model: "plumb_bob"
-D: [0.0, 0.0, 0.0, 0.0, 0.0]
-K: [421.09368896484375, 0.0, 421.5296630859375, 0.0, 421.09368896484375, 234.677734375, 0.0, 0.0, 1.0]
-K: $$ \begin{matrix}[pixel focal length x (fx) & 0 & offset of principal point from top left corner of image frame in x (o_x) \\
-       0 & fy & o_y \\
-       0 & 0 & 1] \end{matrix}$$
- 
-R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
-P: [421.09368896484375, 0.0, 421.5296630859375, 0.0, 0.0, 421.09368896484375, 234.677734375, 0.0, 0.0, 0.0, 1.0, 0.0]
+
+![equation(1)](https://user-images.githubusercontent.com/85866129/179522676-939529ca-5846-457e-9cb4-08aaae0b92c3.png)
+
+![equation](https://user-images.githubusercontent.com/85866129/179522608-84295211-d9c4-4973-a9bb-8297c3fbf1bb.png)
+
+
+![equation(4)](https://user-images.githubusercontent.com/85866129/179525616-3aba0049-9c9d-46ed-b88f-9c559a926c09.png)
+
 binning_x: 0
 binning_y: 0
 roi: 
@@ -31,17 +31,10 @@ roi:
   width: 0
   do_rectify: False
 
-$\sqrt{3x-1}+(1+x)^2$
+Explanation: K matrix consist of these variables
 
-Colons can be used to align columns.
+![equation(2)](https://user-images.githubusercontent.com/85866129/179522749-12b49877-8c1a-45cc-bea7-8761de22be25.png)
 
-| K  |  |  |
-| ------------- |-------------| -----|
-| fx | 0  | $$o_x$$ |
-| 0  | fy | $$o_y$$ |
-| 0  | 0  |   1 |
+fx, fy: Focal length in pixels for x and y 
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+o_x, o_y: Offset of principal point from top left corner of image frame in x and y
