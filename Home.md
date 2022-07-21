@@ -14,10 +14,7 @@ header:
 height: 480
 width: 848
 distortion_model: "plumb_bob"
-
-![k](https://user-images.githubusercontent.com/85866129/180160102-a1cffccb-e9ec-44e2-9242-aefc10df666b.png)
-
-![equation](https://user-images.githubusercontent.com/85866129/179522608-84295211-d9c4-4973-a9bb-8297c3fbf1bb.png)
+![k_2](https://user-images.githubusercontent.com/85866129/180171583-82a6af39-1035-4a85-914e-1d14ef073bac.png)
 
 
 ![equation(4)](https://user-images.githubusercontent.com/85866129/179525616-3aba0049-9c9d-46ed-b88f-9c559a926c09.png)
